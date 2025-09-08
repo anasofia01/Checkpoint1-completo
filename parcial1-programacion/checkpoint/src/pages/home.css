@@ -1,0 +1,64 @@
+.home-container {
+	max-width: 1400px;
+	margin: auto;
+	padding: 30px 20px;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: #2d3436;
+	background: linear-gradient(135deg, #eef2f3 0%, #dfe9f3 100%);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+
+.home-header {
+	text-align: center;
+	padding: 20px;
+}
+
+.home-title {
+	font-size: 2.8rem;
+	font-weight: 700;
+	color: #1e3799;
+	letter-spacing: 1px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+
+.home-search {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 15px;
+	padding: 25px;
+	background: #ffffff;
+	border-radius: 20px;
+	box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.home-search:hover {
+	transform: translateY(-2px);
+}
+
+.home-list {
+	background: #ffffff;
+	border-radius: 20px;
+	padding: 30px;
+	box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+	.home-title {
+		font-size: 2rem;
+	}
+	.home-search {
+		flex-direction: column;
+		gap: 15px;
+		width: 100%;
+	}
+	.home-search input {
+		width: 100%;
+	}
+}
